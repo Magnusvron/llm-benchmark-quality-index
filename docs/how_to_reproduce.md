@@ -107,7 +107,7 @@ If you want to re-run the scoring exercise with new evaluators:
 python 04_bqai/compute_bqai.py
 ```
 
-Reads `02_scoring/reconciled_scores.csv` (the post-consensus scores) and produces final BQAI scores with tier assignments.
+Reads `02_scoring/reconciled_scores.csv` (the unweighted mean of the three raw sheets; the file name is historical) and produces final BQAI scores with tier assignments.
 
 ## Step 7: Run sensitivity analysis
 

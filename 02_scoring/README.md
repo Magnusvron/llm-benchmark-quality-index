@@ -13,7 +13,7 @@ This directory contains the scoring data from three independent evaluators who s
 
 ## Protocol summary
 
-Three independent evaluators with documented expertise in LLM evaluation methodology scored each benchmark under a **blinded protocol**: each evaluator worked from the same operational rubric (`../01_rubric/BQAI_rubric_full.md`) and the same Excel template (`../docs/BQAI_scoring_template_ES.xlsx`), with no inter-evaluator communication during the scoring phase. Each scored every benchmark on every dimension Q1–Q7 in `[0, 1]`.
+Three independent evaluators with documented expertise in LLM evaluation methodology scored each benchmark independently: each evaluator worked from the same operational rubric (`../01_rubric/BQAI_rubric_full.md`) and the same Excel template (`../docs/BQAI_scoring_template_ES.xlsx`), and filled their own sheet. Each scored every benchmark on every dimension Q1–Q7 in `[0, 1]`.
 
 After all three submitted their scoring sheets, the raw per-evaluator scores were used to compute formal inter-rater reliability metrics (see `../03_iaa/`). Final BQAI scores in `reconciled_scores.csv` are the **unweighted mean** of the three evaluator scores per cell.
 
@@ -21,7 +21,9 @@ After all three submitted their scoring sheets, the raw per-evaluator scores wer
 
 We use unweighted mean aggregation rather than post-hoc consensus reconciliation. This choice preserves each evaluator's independent judgment in the aggregated score and yields IAA metrics (ICC, weighted κ) that reflect genuine pre-aggregation agreement rather than agreement engineered through reconciliation discussion. Sources of disagreement, particularly in Q5 (robustness/contamination, where mean |Δ| = 0.162), are documented transparently in `../03_iaa/iaa_report.md` rather than resolved.
 
-This is an intentional methodological choice: we report the BQAI as it emerges from independent blinded scoring, including its uncertainty, rather than presenting a more confident-looking consensus that would mask the genuine epistemic variation among expert evaluators.
+This is an intentional methodological choice: we report the BQAI as it emerges from independent scoring, including its uncertainty, rather than presenting a more confident-looking consensus that would mask the genuine epistemic variation among expert evaluators.
+
+Collection details and two irregularities found in a later audit (a date entry error and nine shared free-text notes) are documented in [`../PROVENANCE.md`](../PROVENANCE.md); the original sheets are unchanged.
 
 ## Evaluators
 

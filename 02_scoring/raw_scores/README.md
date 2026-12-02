@@ -1,6 +1,8 @@
 # 02_scoring/raw_scores/ — Filled scoring sheets
 
-Three Excel files, one per independent blinded evaluator, each containing scores for the 30 BQAI sample benchmarks across the seven quality dimensions Q1–Q7.
+Three Excel files, one per evaluator, each containing scores for the 30 BQAI sample benchmarks across the seven quality dimensions Q1–Q7.
+
+These are the original files as committed in May 2026. See [`../../PROVENANCE.md`](../../PROVENANCE.md) for the date entry error in the Miranda sheet and the notes shared by two sheets.
 
 ## Files
 

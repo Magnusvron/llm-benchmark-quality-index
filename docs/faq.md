@@ -62,16 +62,16 @@ Low IAA (e.g., ICC < 0.60) would indicate genuine ambiguity in the rubric, not j
 
 We expect IAA to be in the **good to excellent range** (ICC ≥ 0.75, weighted κ ≥ 0.60) based on:
 - The structured rubric with verifiable indicators
-- The blinded protocol
+- Independent scoring by each evaluator
 - The evaluators' shared expertise in LLM methodology
 
-### Why are scores reconciled after IAA computation?
+### Are scores reconciled after IAA computation?
 
-This is the standard psychometric protocol:
-1. **Raw scores** preserve the agreement signal (used for IAA computation).
-2. **Reconciled scores** improve methodological soundness (used for final BQAI).
-
-Both are released in the repository to maintain full transparency.
+No. In the 2026 study the final BQAI input is the unweighted mean of the three raw sheets
+(`02_scoring/reconciled_scores.csv` keeps its historical file name). No consensus round was held,
+so the aggregated scores retain evaluator disagreement. Raw sheets and means are both released.
+The rubric's reconciliation procedure (`01_rubric/BQAI_rubric_full.md`) remains a recommendation
+for future applications.
 
 ## About the performance matrix
 
@@ -119,7 +119,7 @@ Yes — the repository is archived on Zenodo with a permanent DOI. See the badge
 
 Yes, partially. The AHP pairwise comparisons reflect human judgment about what matters in LLM evaluation. The rubric scoring requires evaluator judgment about whether evidence is sufficient. We mitigate this by:
 1. **Documenting the rubric** with verifiable indicators (not arbitrary judgments).
-2. **Using multiple evaluators** with blinded protocol.
+2. **Using multiple evaluators** who score independently.
 3. **Reporting IAA** to quantify residual subjectivity.
 4. **Sensitivity analysis** to show conclusions are robust to weight choices.
 

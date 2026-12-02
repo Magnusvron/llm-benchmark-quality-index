@@ -1,3 +1,5 @@
+# DEVELOPMENT ONLY: generates synthetic evaluator sheets to test compute_iaa.py.
+# Its output is NOT used for any reported result; real sheets are in 02_scoring/raw_scores/.
 """Generate synthetic evaluator scoring Excel files for development testing.
 
 This script was used during initial development to validate the IAA pipeline

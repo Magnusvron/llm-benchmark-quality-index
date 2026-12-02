@@ -35,7 +35,7 @@ This analysis directly addresses **Reviewer 1, Comments 1 and 2**:
 > "Did you evaluate inter-annotator agreement for BQAI scoring? If not, how can the consistency and reliability of the scores be validated?"
 
 Our response:
-1. **Three independent evaluators** under a blinded protocol (not two as in original).
+1. **Three independent evaluators** (not two as in original); collection details in [`../PROVENANCE.md`](../PROVENANCE.md).
 2. **Standard IAA metrics** (ICC + weighted κ) replace the prior single mean-absolute-difference measure.
 3. **Operational rubric** with verifiable indicators (see `../01_rubric/`) minimizes subjective judgment.
 4. **Full data and code released** in this repository allow any researcher to verify the analysis.

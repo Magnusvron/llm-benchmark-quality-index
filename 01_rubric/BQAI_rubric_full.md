@@ -235,4 +235,7 @@ When multiple evaluators score the same benchmark, the recommended reconciliatio
 5. **Document reconciliation decisions** in `02_scoring/reconciliation_log.md`.
 6. **Use reconciled (post-consensus) scores** as the final BQAI input.
 
+> **Note (2026 study).** The 30-benchmark study did not hold a reconciliation round: final scores are the
+> unweighted mean of the three raw sheets, and no `reconciliation_log.md` exists. See `../02_scoring/README.md`.
+
 This protocol preserves both the formal IAA evidence (computed on raw scores) and the methodological soundness of final scores (computed on reconciled scores).

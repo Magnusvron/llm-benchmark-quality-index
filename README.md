@@ -41,9 +41,9 @@ Benchmarks are classified into three tiers:
 Each numbered directory corresponds to a distinct component of the BQAI framework:
 
 ```
-llm-benchmark-quality-index/
+./
 ├── 01_rubric/                  Operational scoring rubric for Q1-Q7
-├── 02_scoring/                 Raw scores from 3 evaluators + reconciliation log
+├── 02_scoring/                 Raw scores from 3 evaluators + aggregated means
 ├── 03_iaa/                     Inter-rater reliability analysis (ICC, weighted κ)
 ├── 04_bqai/                    BQAI computation + AHP weight derivation + sensitivity
 ├── 05_performance_matrix/      Model × benchmark performance matrix with source traceability
@@ -98,7 +98,8 @@ For a step-by-step reproduction guide, see [`docs/how_to_reproduce.md`](docs/how
 ## Key results
 
 Applying the BQAI to the 30-benchmark sample (48% of the curated 63-benchmark
-corpus) under a **three-evaluator blinded protocol** yields a notably conservative
+corpus) under a **three-evaluator independent-scoring protocol** (see
+[`PROVENANCE.md`](PROVENANCE.md)) yields a notably conservative
 tier distribution:
 
 - **Tier A (BQAI ≥ 0.82):** **HLE** (0.831) is the sole Tier A benchmark.
@@ -118,9 +119,12 @@ tier distribution:
 variation about how to penalize benchmark saturation. Full IAA report:
 [`03_iaa/iaa_report.md`](03_iaa/iaa_report.md).
 
-**Sensitivity:** Tier classifications remain robust across Monte Carlo
-perturbation (29/30 stable at ±10%) and four realistic alternative weighting
-schemes (Kendall τ ≥ 0.82, tier agreement ≥ 80%). Full sensitivity report:
+**Sensitivity:** Rankings are stable across Monte Carlo perturbation (29/30
+tiers stable at ±10%) and four alternative weighting schemes (Kendall τ ≥ 0.82,
+tier agreement ≥ 80%); with equal weights tier agreement is 73% (8/30 change).
+Benchmarks near a cut are sensitive: SWE-bench Verified (0.720) moves to Tier C
+under four of the five alternative schemes, and 12/30 benchmarks would receive a
+different tier if scored by a single evaluator. Full sensitivity report:
 [`04_bqai/sensitivity_report.md`](04_bqai/sensitivity_report.md).
 
 The conservative outcome under multi-evaluator absolute-agreement scoring is a
