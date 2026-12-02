@@ -54,4 +54,20 @@ Outputs:
 
 ## Status
 
-🟡 **Pending evaluator submissions** — the `compute_iaa.py` script is implemented in `../04_bqai/` (will be moved here in Session 2) and ready to run; results will be added after the three evaluators submit.
+✓ **Complete.** All three evaluators submitted; IAA computed; outputs in `iaa_results.json` and `iaa_report.md`.
+
+## Headline results
+
+Mean ICC(2,k) = **0.855** across the seven dimensions (range 0.744–0.943), indicating **good agreement** under standard psychometric thresholds. Mean quadratic-weighted Cohen's κ = **0.541** (moderate agreement under the more conservative ordinal interpretation).
+
+| Dim | ICC(2,k) | 95% CI | Weighted κ | Mean \|Δ\| |
+|-----|----------|--------|------------|-----------|
+| Q1 Annotation | 0.744 | [0.54, 0.87] | 0.383 | 0.060 |
+| Q2 Clarity | 0.802 | [0.64, 0.90] | 0.461 | 0.046 |
+| Q3 Standardization | 0.828 | [0.69, 0.91] | 0.580 | 0.060 |
+| Q4 Reproducibility | 0.884 | [0.79, 0.94] | 0.543 | 0.064 |
+| Q5 Robustness | 0.852 | [0.65, 0.93] | 0.645 | 0.162 |
+| Q6 Coverage | 0.928 | [0.86, 0.96] | 0.671 | 0.087 |
+| Q7 Fairness | 0.943 | [0.89, 0.97] | 0.502 | 0.064 |
+
+Q5 (robustness/contamination) exhibited the largest disagreement (mean |Δ| = 0.162), reflecting genuine conceptual variation among evaluators about how to penalize benchmark saturation. We retain this disagreement transparently in the aggregated scores. Full discussion in [`iaa_report.md`](iaa_report.md).

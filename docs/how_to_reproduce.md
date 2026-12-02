@@ -88,11 +88,18 @@ python 03_iaa/compute_iaa.py
 
 This produces `03_iaa/iaa_results.json` and `03_iaa/iaa_report.md`.
 
+To also generate `02_scoring/reconciled_scores.csv` as the mean across evaluators
+(overwriting any existing file):
+
+```bash
+python 03_iaa/compute_iaa.py --write-reconciled
+```
+
 If you want to re-run the scoring exercise with new evaluators:
 1. Share `BQAI_Protocolo_ES.docx` and `BQAI_scoring_template_ES.xlsx` (in `docs/`) with three independent evaluators.
 2. Wait for filled Excel files back.
 3. Place them in `02_scoring/raw_scores/`.
-4. Run `python 03_iaa/compute_iaa.py`.
+4. Run `python 03_iaa/compute_iaa.py --write-reconciled`.
 
 ## Step 6: Compute BQAI scores
 

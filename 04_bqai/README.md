@@ -67,4 +67,16 @@ The expanded sensitivity analysis (4 perturbation regimes vs. the original singl
 
 ## Status
 
-🟡 **Scripts to be implemented in Session 2.** The methodology is fully documented above; implementation pending.
+✓ **Complete.** Scripts implemented, validated, and run on the real three-evaluator data. Outputs in this directory.
+
+## Headline results
+
+The 30-benchmark BQAI assessment yields a notably conservative tier distribution:
+
+- **Tier A (BQAI ≥ 0.82):** 1 benchmark — HLE (0.831).
+- **Tier B (0.70–0.82):** 10 benchmarks — LiveBench (0.786), LiveCodeBench (0.772), HELM (0.769), HarmBench (0.727), SWE-bench Verified (0.720), CLadder (0.719), OlympiadBench (0.716), MMMU (0.714), MMLU-Pro (0.710), BBQ (0.707).
+- **Tier C (< 0.70):** 19 benchmarks, including the saturation-driven foundational group (MMLU, GSM8K, HellaSwag, HumanEval).
+
+Multi-regime sensitivity analysis confirms ranking stability: 29/30 benchmarks retain their tier under ±10% Monte Carlo perturbation, and Kendall's τ ≥ 0.82 across four realistic priority-shifted weighting schemes. See `sensitivity_report.md` for details.
+
+Full per-benchmark BQAI scores: `bqai_results.csv`.
